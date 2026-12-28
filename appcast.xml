@@ -3,6 +3,28 @@
 <channel>
 <title>ABC OBS</title>
 <item>
+<title>ABC OBS 0.2.4</title>
+<pubDate>Mon, 28 Dec 2026 03:37:03 +0000</pubDate>
+<sparkle:version>6</sparkle:version>
+<sparkle:shortVersionString>0.2.4</sparkle:shortVersionString>
+<sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+<description><![CDATA[<ul>
+<li>app: A switch to turn viewer counts off</li>
+<li>app: Viewer requests keep their secrets out of URLs</li>
+<li>app: Viewer counts beside YouTube and Facebook</li>
+<li>app: Header pills show the inputs in use</li>
+<li>app: Square preview; taller meter for the live source</li>
+<li>log: Keep an event log of every service</li>
+<li>health: Lost frames by cause, judged over a minute</li>
+<li>docs: Stream and recording details moved</li>
+<li>app: Stream details under Go live; no footer</li>
+<li>app: Recording storage under the record button</li>
+<li>audio: Label the meters ATEM and Intro/Outro</li>
+<li>audio: Drop the loudness pill; Monitor in its place</li>
+</ul>]]></description>
+<enclosure url="https://github.com/alpinebible/abc-obs-releases/releases/download/v0.2.4/ABC-OBS-0.2.4.dmg" length="46152716" type="application/octet-stream" sparkle:edSignature="IViYfZT/9kSI+fl7Yj3Kjamzx+iCinXOHnT+NI/QZSyqdLrPtOD/4C1la3BQmUdzFkj7IbAIubVDOXNSs8mKDg=="/>
+</item>
+<item>
 <title>ABC OBS 0.2.3</title>
 <pubDate>Sun, 27 Dec 2026 16:35:04 +0000</pubDate>
 <sparkle:version>5</sparkle:version>
