@@ -3,6 +3,17 @@
 <channel>
 <title>ABC OBS</title>
 <item>
+<title>ABC OBS 0.3.2</title>
+<pubDate>Mon, 28 Dec 2026 12:46:43 +0000</pubDate>
+<sparkle:version>9</sparkle:version>
+<sparkle:shortVersionString>0.3.2</sparkle:shortVersionString>
+<sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+<description><![CDATA[<ul>
+<li>app: The update pill asks before installing</li>
+</ul>]]></description>
+<enclosure url="https://github.com/alpinebible/abc-obs-releases/releases/download/v0.3.2/ABC-OBS-0.3.2.dmg" length="46101513" type="application/octet-stream" sparkle:edSignature="0McavrfHqQ6EVbM67C8Ut0mAwq8BP3u3uvSeXSb9HXxa4JbBy/imFKcTRP1cktg1q2fnCvf2287NU6Ilgvt+Dw=="/>
+</item>
+<item>
 <title>ABC OBS 0.3.1</title>
 <pubDate>Mon, 28 Dec 2026 12:29:23 +0000</pubDate>
 <sparkle:version>8</sparkle:version>
