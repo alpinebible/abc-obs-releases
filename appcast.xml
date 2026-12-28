@@ -3,6 +3,18 @@
 <channel>
 <title>ABC OBS</title>
 <item>
+<title>ABC OBS 0.3.1</title>
+<pubDate>Mon, 28 Dec 2026 12:29:23 +0000</pubDate>
+<sparkle:version>8</sparkle:version>
+<sparkle:shortVersionString>0.3.1</sparkle:shortVersionString>
+<sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+<description><![CDATA[<ul>
+<li>app: Closing the window mid-service needs doing twice</li>
+<li>app: Monitor follows the system output, survives resets</li>
+</ul>]]></description>
+<enclosure url="https://github.com/alpinebible/abc-obs-releases/releases/download/v0.3.1/ABC-OBS-0.3.1.dmg" length="46302438" type="application/octet-stream" sparkle:edSignature="v+pe9/0lUs3bD5EltShU6Sy9al1AVPONZEGUAoSzPeYH/Ku04/77ZY2GPb5Xp2thVoiMw3QIcrwOHslHtCl5AA=="/>
+</item>
+<item>
 <title>ABC OBS 0.3.0</title>
 <pubDate>Mon, 28 Dec 2026 03:54:55 +0000</pubDate>
 <sparkle:version>7</sparkle:version>
